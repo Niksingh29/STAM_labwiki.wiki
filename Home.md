@@ -6,6 +6,6 @@ Welcome to the STAM_labwiki wiki!
 
 **1. Analysis and codes**
 ------------------------------------
-1.1 [[SNP handling]]
+1.1 [[SNP handling]]    
 1.2 [[Genome assembly]]
 
