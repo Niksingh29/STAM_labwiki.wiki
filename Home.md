@@ -4,7 +4,7 @@ Welcome to the STAM_labwiki wiki!
 ------------------------------------
 [[How to edit this wiki]]
 
-**1. Data analyses**
+**1. Analysis and codes**
 ------------------------------------
 1.1 [[SNP handling]]
 
