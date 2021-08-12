@@ -1,0 +1,5 @@
+Welcome to the STAM_labwiki wiki!
+
+**1. Data analyses**
+------------------------------------
+1.1 [[first page]]
