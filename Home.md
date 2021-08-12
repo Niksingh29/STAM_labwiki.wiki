@@ -8,3 +8,4 @@ Welcome to the STAM_labwiki wiki!
 ------------------------------------
 1.1 [[SNP handling]]
 1.2 [[Genome assembly]]
+
